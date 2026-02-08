@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** January 30, 2026
+**Effective Date:** February 8, 2026
 
 **App Name:** Dump
 
@@ -32,9 +32,8 @@ Dump ("the App") is a voice-first task management application. Your privacy is i
 **What:** Audio from your microphone when you use voice input.
 
 **How it's used:**
-- Processed using Apple's Speech Recognition framework
+- Processed using ElevenLabs speech transcription services
 - Converted to text immediately
-- Apple may process audio on-device or on their servers depending on system settings
 - Audio is not stored by the App; only the resulting text is saved
 
 ### 3. Contact Suggestions (Optional)
@@ -84,12 +83,12 @@ Dump ("the App") is a voice-first task management application. Your privacy is i
 - **Privacy:** Governed by each provider's privacy policy (e.g., [OpenRouter's Privacy Policy](https://openrouter.ai/privacy), [Google's Privacy Policy](https://policies.google.com/privacy))
 - **Fallback:** When offline, classification uses on-device heuristics (no data transmitted)
 
-### Apple Speech Recognition
+### ElevenLabs (Speech Transcription)
 
 - **Purpose:** Convert voice input to text
-- **Data shared:** Audio may be processed on-device or on Apple's servers depending on system settings
-- **Storage:** Audio is not stored by the App
-- **Privacy:** Governed by [Apple's Privacy Policy](https://www.apple.com/privacy/)
+- **Data shared:** Audio from your microphone when you use voice input
+- **Storage:** Audio is not stored by the App; ElevenLabs may process and retain data according to its policies and your configured settings
+- **Privacy:** Governed by [ElevenLabs' Privacy Policy](https://elevenlabs.io/privacy)
 
 ---
 
@@ -165,7 +164,7 @@ If you have questions about this Privacy Policy or your data:
 | Data Type | Collected | Stored Locally | Synced to iCloud | Sent to Third Parties |
 |-----------|-----------|----------------|------------------|----------------------|
 | Task text | Yes | Yes | Yes (if signed in) | Yes (AI classification) |
-| Voice audio | Temporarily | No | No | Yes (Apple speech processing) |
+| Voice audio | Temporarily | No | No | Yes (ElevenLabs speech transcription) |
 | Contacts (suggestions) | Optional | No | No | No |
 | Share invites (email/phone) | Yes (if you invite) | No | No | Yes (Apple/CloudKit) |
 | Crash reports | Yes | No | No | Yes (Apple) |
@@ -173,4 +172,4 @@ If you have questions about this Privacy Policy or your data:
 
 ---
 
-*Last updated: January 30, 2026*
+*Last updated: February 8, 2026*
