@@ -1,175 +1,132 @@
 # Privacy Policy
 
-**Effective Date:** February 8, 2026
+**Effective date:** December 24, 2026
 
-**App Name:** Dump
-
----
-
-## Overview
-
-Dump ("the App") is a voice-first task management application. Your privacy is important to us. This policy explains what data the App collects, how it's used, and your rights.
-
-**Summary:** Dump stores your tasks locally on your device and syncs them via your personal iCloud account. We do not collect, store, or sell your personal data on our servers.
+**App:** Dump (iPhone)
 
 ---
 
-## Information We Collect
+## Summary
 
-### 1. Task Content
+Dump turns what you say or type into sorted tasks. To do that, and to keep your tasks backed up and in sync across your devices, Dump stores your tasks and lists on its own servers, and sends what you capture to an AI model to sort it.
 
-**What:** The text of tasks you create (via voice or keyboard), including titles, notes, due dates, and any subtasks.
-
-**How it's used:**
-- Stored locally on your device
-- Synced to your personal iCloud account (if signed in)
-- Sent to AI services for classification (see "Third-Party Services" below)
-
-**Retention:** Task data remains on your device and iCloud until you delete it.
-
-### 2. Voice Input
-
-**What:** Audio from your microphone when you use voice input.
-
-**How it's used:**
-- Processed using ElevenLabs speech transcription services
-- Converted to text immediately
-- Audio is not stored by the App; only the resulting text is saved
-
-### 3. Contact Suggestions (Optional)
-
-**What:** Names, emails, and phone numbers from your Contacts when you enable suggestions for sharing.
-
-**How it's used:**
-- Used locally to suggest people to share lists with
-- Not stored on our servers
-- Access is optional and can be denied or revoked in Settings
-
-### 4. Sharing Invitations
-
-**What:** Email addresses or phone numbers you enter to invite collaborators.
-
-**How it's used:**
-- Sent to Apple/CloudKit to look up the recipient's iCloud account
-- Used only to deliver the share invitation
-- Not stored on our servers
-
-### 5. Crash Reports
-
-**What:** Technical information about app crashes
-
-**How it's used:**
-- Helps us identify and fix bugs
-- Contains no task content or personal data
-- Collected via Apple's standard crash reporting
+- We don't sell your data, show ads, or track you across other apps and websites.
+- AI providers only receive what's needed to sort a capture, and the models don't train on it.
+- You can delete your account and everything stored with it from inside the app, at any time.
 
 ---
 
-## Third-Party Services
+## What Dump collects, and why
 
-### Apple iCloud (CloudKit)
+### 1. Your account
 
-- **Purpose:** Sync tasks across your devices and enable list sharing
-- **Data shared:** Task content, list names, sharing metadata
-- **Storage:** Your personal iCloud account (private database)
-- **Privacy:** Governed by [Apple's Privacy Policy](https://www.apple.com/privacy/)
+When you first open Dump, it creates an account with no name or email, so your tasks can be backed up from the start.
 
-### Third-Party AI Providers (AI Classification)
+If you choose to sign in with **Apple**, **Google** or **email**, we also store:
+- the email address that sign-in gives us (with Sign in with Apple this may be a private relay address), and
+- an ID from Apple or Google that links the sign-in to your account.
 
-- **Purpose:** Intelligent task classification and organization
-- **Data shared:** Task text (sent for processing)
-- **Providers:** We may use third-party LLM providers (e.g., OpenRouter, Google Gemini)
-- **Storage:** Providers may retain data according to their policies; we configure requests to minimize retention where possible
-- **Privacy:** Governed by each provider's privacy policy (e.g., [OpenRouter's Privacy Policy](https://openrouter.ai/privacy), [Google's Privacy Policy](https://policies.google.com/privacy))
-- **Fallback:** When offline, classification uses on-device heuristics (no data transmitted)
+We use these only to sign you in and to send sign-in emails and codes. We don't send marketing email.
 
-### ElevenLabs (Speech Transcription)
+### 2. Tasks and lists
 
-- **Purpose:** Convert voice input to text
-- **Data shared:** Audio from your microphone when you use voice input
-- **Storage:** Audio is not stored by the App; ElevenLabs may process and retain data according to its policies and your configured settings
-- **Privacy:** Governed by [ElevenLabs' Privacy Policy](https://elevenlabs.io/privacy)
+**What:** the tasks you capture and edit (titles, notes, due dates, reminders, subtasks, whether they're done), your lists (name, emoji, due date, status), and repeating-task rules.
 
----
+**Why:** to show them on your device, back them up, and keep them in sync on every device signed in to your account.
 
-## Data Storage & Security
+**Where:** on your device, and on our servers (Supabase, see "Service providers").
 
-### Local Storage
-- Tasks are stored in a local database on your device
-- Protected by your device's security (passcode, Face ID, etc.)
+### 3. Voice
 
-### iCloud Sync
-- Data syncs via Apple's CloudKit to your personal iCloud account
-- Encrypted in transit and at rest by Apple
-- Only accessible to you and people you explicitly share lists with
+**What:** audio from the microphone, only while you're capturing by voice.
 
-### We Do Not
-- Store your data on our own servers
-- Sell or share your data with advertisers
-- Use your data for purposes other than app functionality
-- Track you across apps or websites
+**Why:** to turn speech into text. Audio is streamed to ElevenLabs for transcription. If that isn't available, your iPhone transcribes it on the device with Apple's speech recognition.
 
----
+Dump doesn't keep the audio. Only the resulting text is saved, as a task.
 
-## List Sharing
+### 4. AI sorting
 
-When you share a list with others:
-- Shared users can see tasks in that list
-- Sharing uses Apple's CloudKit sharing infrastructure
-- You control who has access and can revoke access at any time
-- Collaborators are identified by their iCloud account
+**What:** the text of each capture, the current date and time, and the names of your lists, so the model can file tasks into them.
 
----
+**Why:** to turn a capture into tasks, with a title, a list, a date and other details.
 
-## Your Rights
+**How:** the text goes to our server, which sends it to an AI model through OpenRouter. The model currently used is Meta's Muse Ember. Our server decides the model, and may change it as better ones become available. When your phone is offline, Dump can sort on the device with Apple's built-in model instead, and nothing leaves the phone.
 
-### Access & Export
-- All your data is visible within the app
-- You can view, edit, or delete any task at any time
+Without a trial or subscription, captures aren't sorted at all, and nothing is sent to an AI model.
 
-### Deletion
-- Delete individual tasks by swiping or using the delete action
-- Delete all data by removing the app from your device
-- iCloud data can be managed in Settings > [Your Name] > iCloud > Manage Storage
+The models don't use your captures to train. OpenRouter and the model provider handle requests under their own privacy policies.
 
-### Data Portability
-- Your data is stored in your personal iCloud account
-- You maintain ownership and control
+### 5. Subscriptions
+
+**What:** whether you have a trial or subscription, which plan, and when it renews or ends.
+
+**Why:** to unlock sorting for subscribers.
+
+**How:** Apple processes all payments. We never see your payment details. RevenueCat, our subscription service, receives the purchase records from Apple, linked to your Dump account ID, and tells our server your plan status.
+
+### 6. Keeping the service safe
+
+- **App Attest:** Apple's App Attest lets our server check that requests come from the real Dump app. This involves a device key, not personal information.
+- **Usage counts:** for each day, we count how many sorting and transcription requests your account made, and the AI model's token use and cost. These counts don't contain what you said. We use them to prevent abuse and to see what the service costs.
+- **Error logs:** our servers keep short technical error logs to fix problems.
+
+### 7. Crash reports
+
+If you've allowed it in your iPhone settings, Apple shares crash reports with us. They contain technical information, not your tasks.
 
 ---
 
-## Children's Privacy
+## Service providers
 
-Dump does not knowingly collect data from children under 13. The App is rated 4+ and contains no age-restricted content.
+| Provider | What it does for Dump | What it receives | Privacy policy |
+| --- | --- | --- | --- |
+| Supabase | Our servers and database: accounts, tasks, lists, sign-in emails | Account details, tasks, lists, plan status | [supabase.com/privacy](https://supabase.com/privacy) |
+| OpenRouter, and the provider of the model it routes to | Sorts captures with the AI model | Capture text, date and time, list names | [openrouter.ai/privacy](https://openrouter.ai/privacy) |
+| ElevenLabs | Speech-to-text | Voice audio while capturing | [elevenlabs.io/privacy](https://elevenlabs.io/privacy) |
+| RevenueCat | Subscriptions | Purchase records, your Dump account ID | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
+| Resend | Sends sign-in emails | Your email address, the sign-in code or link | [resend.com/legal/privacy-policy](https://resend.com/legal/privacy-policy) |
+| Apple | Sign in with Apple, payments, App Attest, on-device speech and models, crash reports | As described above | [apple.com/privacy](https://www.apple.com/privacy/) |
+| Google | Sign in with Google, if you choose it | The sign-in request | [policies.google.com/privacy](https://policies.google.com/privacy) |
 
 ---
 
-## Changes to This Policy
+## How long we keep data
 
-We may update this Privacy Policy from time to time. Changes will be posted here with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated policy.
+- **Tasks and lists** are kept until you delete them, or delete your account. A deleted task is marked deleted, so the deletion reaches your other devices.
+- **Your account** is kept until you delete it.
+- **Usage counts** are kept for up to 12 months, and **error logs** for up to 30 days.
 
 ---
 
-## Contact Us
+## Your choices and rights
 
-If you have questions about this Privacy Policy or your data:
+- **See and edit:** everything Dump stores about your tasks is visible and editable in the app.
+- **Sign out:** Settings → Account → Sign out. You choose whether to keep this iPhone's tasks or remove them.
+- **Delete your account:** Settings → Account → Delete account. This permanently deletes your account and every task and list stored with it on our servers. If you have a subscription, cancel it in your Apple Account settings, since Apple handles billing.
+- **Microphone:** you can turn it off in iPhone Settings; typing still works.
+- **Questions or requests:** contact us (below) to ask for a copy of your data, or for anything else about your privacy.
+
+---
+
+## Security
+
+Data is encrypted in transit (HTTPS) and at rest on our servers. Each account can only read and change its own data. On your iPhone, your sign-in is kept in the Keychain.
+
+---
+
+## Children
+
+Dump isn't directed to children under 13, and we don't knowingly collect their data.
+
+---
+
+## Changes to this policy
+
+When this policy changes, we'll post the new version here with a new effective date. If a change is significant, we'll also tell you in the app.
+
+---
+
+## Contact
 
 - **Email:** anujnijhawan@gmail.com
-- **GitHub Issues:** [https://github.com/oyeanuj/dump-public/issues](https://github.com/oyeanuj/dump-public/issues)
-
----
-
-## Summary Table
-
-| Data Type | Collected | Stored Locally | Synced to iCloud | Sent to Third Parties |
-|-----------|-----------|----------------|------------------|----------------------|
-| Task text | Yes | Yes | Yes (if signed in) | Yes (AI classification) |
-| Voice audio | Temporarily | No | No | Yes (ElevenLabs speech transcription) |
-| Contacts (suggestions) | Optional | No | No | No |
-| Share invites (email/phone) | Yes (if you invite) | No | No | Yes (Apple/CloudKit) |
-| Crash reports | Yes | No | No | Yes (Apple) |
-| Personal identifiers | Only if you enable contacts or invite | No | No | Yes (Apple/CloudKit) |
-
----
-
-*Last updated: February 8, 2026*
+- **GitHub issues:** [github.com/oyeanuj/dump-public/issues](https://github.com/oyeanuj/dump-public/issues)
